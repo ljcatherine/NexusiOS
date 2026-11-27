@@ -1,16 +1,17 @@
 <div align="center">
 
-<img src="docs/design/nexus-icon.svg" width="112" alt="Nexus Orbit N icon">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
+  <img src="assets/readme/hero-light.svg" alt="Nexus for iPhone: A native SwiftUI home-lab app for iPhone and iPad · SSH, files, services, AI">
+</picture>
 
-# Nexus
+# Nexus for iPhone
+
+[![iOS 17+](https://img.shields.io/badge/iOS-17%2B-0B1430?style=flat-square&logo=apple&logoColor=E9EDF7&labelColor=070C18)](project.yml) [![Swift 6.4](https://img.shields.io/badge/Swift-6.4-0B1430?style=flat-square&logo=swift&logoColor=F1C07E&labelColor=070C18)](Package.swift) [![SwiftUI](https://img.shields.io/badge/UI-SwiftUI-0B1430?style=flat-square&labelColor=070C18)](App) [![Built with xtool](https://img.shields.io/badge/built%20with-xtool%20on%20NixOS-0B1430?style=flat-square&logo=nixos&logoColor=9CBCFF&labelColor=070C18)](docs/BUILDING.md)
 
 **Your Linux home lab, in your pocket.**<br>
 A native SwiftUI app for iPhone and iPad: SSH terminals, files, services, host health and an AI workspace.
-
-[![iOS 17+](https://img.shields.io/badge/iOS-17%2B-0B1430?style=flat-square&logo=apple&logoColor=E9EDF7&labelColor=070C18)](project.yml)
-[![Swift 6.4](https://img.shields.io/badge/Swift-6.4-0B1430?style=flat-square&logo=swift&logoColor=F1C07E&labelColor=070C18)](Package.swift)
-[![SwiftUI](https://img.shields.io/badge/UI-SwiftUI-0B1430?style=flat-square&labelColor=070C18)](App)
-[![Built with xtool](https://img.shields.io/badge/built%20with-xtool%20on%20NixOS-0B1430?style=flat-square&logo=nixos&logoColor=9CBCFF&labelColor=070C18)](docs/BUILDING.md)
 
 [**Latest build**](https://github.com/ljcatherine/NexusiOS/releases/latest) ·
 [Docs](docs/README.md) ·
@@ -21,6 +22,19 @@ A native SwiftUI app for iPhone and iPad: SSH terminals, files, services, host h
 </div>
 
 ---
+
+## Highlights
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/highlights-light.svg">
+  <img src="assets/readme/highlights-light.svg" alt="Nexus for iPhone at a glance: 5 areas; iOS 17+ SwiftUI; Keychain credentials and host pins; 3 image attachments.">
+</picture>
+
+- **5 areas:** SSH and terminal, overview and monitoring, files, services, and AI.
+- **iOS 17+**, written in SwiftUI with Swift 6.4 and built on Linux with xtool.
+- **Credentials and host pins** live in the iOS Keychain; a changed host key is rejected.
+- **Up to 3 image attachments** per AI message, plus on-device OCR for scanned PDFs.
 
 ## What the app does
 
